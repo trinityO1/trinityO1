@@ -1,49 +1,16 @@
+# Hey Myself Suryam Singh! 👋
 
-# Hey there! 👋 Welcome to my GitHub
+I'ma Developer making fun projects, game mods, and random everyday tools. Anime enthusiast. 🎌
 
-I'm a developer who loves creating fun projects, crafting game mods, and finding joy in the everyday things—oh, and I'm totally into anime! 🎌✨
+Just vibing and building cool stuff with Python, Flask, Django, Java, and web technologies.
 
----
+[![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-2.0+-green?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Django](https://img.shields.io/badge/Django-4.0+-darkgreen?logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-Web-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![Java](https://img.shields.io/badge/Java-11+-red?logo=java&logoColor=white)](https://www.java.com/)
+[![Pytest](https://img.shields.io/badge/Pytest-Testing-purple?logo=pytest&logoColor=white)](https://pytest.org/)
+[![Git](https://img.shields.io/badge/Git-GitHub-black?logo=git&logoColor=white)](https://github.com/)
 
-## 🎮 What I Do
-
-- **Game Mods** — I tinker with games, tweak mechanics, and bend the rules to make them more fun
-- **Fun Projects** — Random ideas that pop into my head become code. Some work, some explode, all are entertaining
-- **Everyday Stuff** — Building tools and scripts to make daily life a little easier (and a lot more fun)
-
----
-
-## 🎨 Interests
-
-- 🎬 **Anime** — Probably watching my next favorite series right now
-- 🕹️ **Gaming & Modding** — If it can be modded, I'm interested
-- 💻 **Creative Coding** — Making things just because they sound cool
-- 🚀 **Experimenting** — Learning new things through projects
-
----
-
-## 📚 Current Vibe
-
-I'm constantly exploring new ideas, diving into random projects, and pushing the limits of what I can build. No project is too weird or too small—if it's fun, I'm in.
-
----
-
-## 🤝 Let's Connect
-
-Feel free to:
-- Check out my projects
-- Fork, modify, remix whatever you find
-- Reach out with cool ideas or collaborations
-- Chat about anime recommendations (seriously, I'm always looking for more!)
-
----
-
-## 🎯 Fun Fact
-
-My repos are probably a chaotic mix of genius ideas, half-finished experiments, and things I built at 2 AM while thinking "what if...?" 
-
-*Welcome to the chaos!* 🌪️
-
----
-
-**Last Updated:** 2026
+⭐ Explore my projects, fork, or let's collaborate!
