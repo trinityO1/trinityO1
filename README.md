@@ -11,6 +11,6 @@ Just vibing and building cool stuff with Python, Flask, Django, Java, and web te
 [![HTML5](https://img.shields.io/badge/HTML5-Web-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![Java](https://img.shields.io/badge/Java-11+-red?logo=java&logoColor=white)](https://www.java.com/)
 [![Pytest](https://img.shields.io/badge/Pytest-Testing-purple?logo=pytest&logoColor=white)](https://pytest.org/)
-[![Git](https://img.shields.io/badge/Git-GitHub-black?logo=git&logoColor=white)](https://github.com/)
+[![Git](https://img.shields.io/badge/Git-GitHub-black?logo=git&logoColor=white)](https://github.com/shizuadev)
 
 ⭐ Explore my projects, fork, or let's collaborate!
