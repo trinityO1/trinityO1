@@ -1,6 +1,6 @@
 # Hey Myself Suryam Singh! 👋
 
-I'ma Developer making fun projects, game mods, and random everyday tools. Anime enthusiast. 🎌
+I'ma Developer making fun projects, game mods, and random everyday tools. 
 
 Just vibing and building cool stuff with Python, Flask, Django, Java, and web technologies.
 
