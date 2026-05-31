@@ -1,6 +1,7 @@
 # Hey Myself Suryam Singh! 👋
 
 I'ma Developer making fun projects, game mods, and random everyday tools. 
+I will be 14 and on 14 i want something cool. (jus' yapping)
 
 Just vibing and building cool stuff with Python, Flask, Django, Java, and web technologies.
 
