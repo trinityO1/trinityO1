@@ -1,4 +1,4 @@
-# Hey Myself Suryam Singh! 👋
+# Hey Myself TRINTITY! 👋
 
 I'ma Developer making fun projects, game mods, and random everyday tools. 
 I will be 14 and on 14 i want something cool. (jus' yapping)
