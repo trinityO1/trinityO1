@@ -1,3 +1,3 @@
-# Hey Myself TRINTITY! 👋
+# Hey Myself TRINITY! 👋
 
 ⭐ Explore my projects
